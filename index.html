@@ -39,7 +39,7 @@
         <p class="clocks" aria-label="Local times and moon phase">
           <span class="seg">Tokyo <time id="t-jp"><span></span><span class="colon">:</span><span></span></time></span>
           <span class="seg" id="clock-me" hidden><span id="me-city"></span> <time id="t-me"><span></span><span class="colon">:</span><span></span></time></span>
-          <span class="seg moon" id="moon" role="img" aria-label="Moon phase"><svg class="moon-ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5.25"/><path id="moon-path" fill-rule="evenodd" d=""/></svg></span>
+          <span class="seg moon" id="moon" role="img" tabindex="0" aria-label="Moon phase"><svg class="moon-ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5.25"/><path id="moon-path" fill-rule="evenodd" d=""/></svg></span>
         </p>
       </div>
 
@@ -440,7 +440,7 @@
             if (showMe) put(meT, hm(me, d));
             var m = moon(d);
             $('moon-path').setAttribute('d', m.path);
-            $('moon').title = m.name + ', about ' + m.lit + '% lit';
+            $('moon').setAttribute('data-tip', m.name + ' · ' + m.lit + '% lit');
             $('moon').setAttribute('aria-label', m.name);
             clearTimeout(timer);
             timer = setTimeout(tick, 60000 - (d.getSeconds() * 1000 + d.getMilliseconds()) + 50);
@@ -586,6 +586,7 @@
             setTimeout(skyLoop, 55000 + Math.random() * 70000);
           };
           setTimeout(skyLoop, 20000 + Math.random() * 25000);
+        }
 
           /* Easter egg: type "hadouken", or press down, right, P */
           var buf = [];
@@ -601,16 +602,20 @@
               f.textContent = '~~~(@)';
               f.setAttribute('aria-hidden', 'true');
               document.body.appendChild(f);
-              f.animate([
-                { transform: 'translateX(-120px)', opacity: 0 },
-                { opacity: 1, offset: 0.1 },
-                { transform: 'translateX(' + (window.innerWidth + 40) + 'px)', opacity: 1 }
-              ], { duration: 900, easing: 'cubic-bezier(.5,0,.9,.6)' })
-                .onfinish = function () { f.remove(); };
+              if (reduce) { // no travel: just a brief fade in place
+                f.style.left = '10vw';
+                f.animate([{ opacity: 1 }, { opacity: 1, offset: 0.6 }, { opacity: 0 }], { duration: 900 })
+                  .onfinish = function () { f.remove(); };
+              } else {
+                f.animate([
+                  { transform: 'translateX(-120px)', opacity: 0 },
+                  { opacity: 1, offset: 0.1 },
+                  { transform: 'translateX(' + (window.innerWidth + 40) + 'px)', opacity: 1 }
+                ], { duration: 900, easing: 'cubic-bezier(.5,0,.9,.6)' })
+                  .onfinish = function () { f.remove(); };
+              }
             }
           });
-        }
-
         /* Tab title while you are away */
         var title = document.title;
         document.addEventListener('visibilitychange', function () {

@@ -153,6 +153,38 @@ button:focus-visible {
   cursor: default;
 }
 
+.moon {
+  position: relative;
+}
+
+/* Instant tooltip (hover, keyboard focus, tap) instead of the slow native one */
+.moon::after {
+  content: attr(data-tip);
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  left: 0;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.75rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.12s ease;
+  z-index: 5;
+}
+
+.moon:hover::after,
+.moon:focus::after {
+  opacity: 1;
+}
+
+.moon:focus {
+  outline: none;
+}
+
 .moon-ico {
   flex: none;
   overflow: visible;
