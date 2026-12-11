@@ -4,31 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ian J. Battaglia</title>
-    <meta
-      name="description"
-      content="Ian J. Battaglia is an American writer and photographer based out of Tokyo."
-    />
+    <meta name="description" content="Ian J. Battaglia is an American writer and photographer based out of Tokyo." />
     <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)" />
     <meta property="og:title" content="Ian J. Battaglia" />
-    <meta
-      property="og:description"
-      content="An American writer and photographer based out of Tokyo."
-    />
+    <meta property="og:description" content="An American writer and photographer based out of Tokyo." />
     <link rel="icon" href="assets/icons/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/png" href="assets/icons/favicon.png" sizes="512x512" />
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://use.typekit.net" crossorigin />
+    <link rel="preconnect" href="https://use.typekit.net" crossorigin="" />
     <link rel="stylesheet" href="https://use.typekit.net/ujq5ueo.css" />
     <link rel="stylesheet" href="styles.css" />
     <script>
       // Apply a saved theme before first paint to avoid a flash.
       (function () {
         var root = document.documentElement;
-        root.classList.add('js');
+        root.classList.add("js");
         try {
-          var t = localStorage.getItem('theme');
-          if (t === 'light' || t === 'dark') root.setAttribute('data-theme', t);
+          var t = localStorage.getItem("theme");
+          if (t === "light" || t === "dark") root.setAttribute("data-theme", t);
         } catch (e) {}
       })();
     </script>
@@ -37,9 +31,28 @@
     <div class="wrap">
       <div class="top">
         <p class="clocks" aria-label="Local times and moon phase">
-          <span class="seg">Tokyo <time id="t-jp"><span></span><span class="colon">:</span><span></span></time></span>
-          <span class="seg" id="clock-me" hidden><span id="me-city"></span> <time id="t-me"><span></span><span class="colon">:</span><span></span></time></span>
-          <span class="seg moon" id="moon" role="img" tabindex="0" aria-label="Moon phase"><svg class="moon-ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5.25"/><path id="moon-path" fill-rule="evenodd" d=""/></svg></span>
+          <span class="seg">
+            Tokyo
+            <time id="t-jp">
+              <span></span>
+              <span class="colon">:</span>
+              <span></span>
+            </time>
+          </span>
+          <span class="seg" id="clock-me" hidden="">
+            <span id="me-city"></span>
+            <time id="t-me">
+              <span></span>
+              <span class="colon">:</span>
+              <span></span>
+            </time>
+          </span>
+          <span class="seg moon" id="moon" role="img" tabindex="0" aria-label="Moon phase">
+            <svg class="moon-ico" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
+              <circle cx="6" cy="6" r="5.25"></circle>
+              <path id="moon-path" fill-rule="evenodd" d=""></path>
+            </svg>
+          </span>
         </p>
       </div>
 
@@ -66,44 +79,52 @@
           <div class="about">
             <div class="prose">
               <p>
-                My writing spans fiction, literary criticism, interviews,
-                essays, and beyond. My work has been featured in The Kenyon
-                Review, The LA Review of Books, Input Magazine, The Chicago
-                Reader, and Full Stop Magazine, among others. I am currently
-                working on a novel manuscript and seeking representation.
+                My writing spans fiction, literary criticism, interviews, essays, and beyond. My work has been featured
+                in The Kenyon Review, The LA Review of Books, Input Magazine, The Chicago Reader, and Full Stop
+                Magazine, among others. I am currently working on a novel manuscript and seeking representation.
               </p>
               <p>
-                <a href="https://monochromatic.co">My photography</a> practice
-                centers around street photography, though I also capture
-                portraits and snapshots, and I am always looking to push myself.
+                <a href="https://monochromatic.co">My photography</a>
+                practice centers around street photography, though I also capture portraits and snapshots, and I am
+                always looking to push myself.
               </p>
               <p>
-                I pride myself on the depth of my interests and curiosity, and
-                enjoy reading, journaling, studying Japanese, running, and
-                practicing fighting games, among other pursuits, in my free
-                time.
+                I pride myself on the depth of my interests and curiosity, and enjoy reading, journaling, studying
+                Japanese, running, and practicing fighting games, among other pursuits, in my free time.
               </p>
               <p>
                 I am an editor at large at
                 <a href="https://chireviewofbooks.com/author/ianjbattaglia/">the Chicago Review of Books</a>
-                where I write a column on fiction translated into English called
-                “<a href="https://chireviewofbooks.com/category/features/the-translators-voice/">The Translator’s Voice</a>,”
-                and I’m also a former editor and staff writer at
-                <a href="https://www.tofugu.com/about/people/ian-j-battaglia/">Tofugu</a>.
+                where I write a column on fiction translated into English called “
+                <a href="https://chireviewofbooks.com/category/features/the-translators-voice/">
+                  The Translator’s Voice
+                </a>
+                ,” and I’m also a former editor and staff writer at
+                <a href="https://www.tofugu.com/about/people/ian-j-battaglia/">Tofugu</a>
+                .
               </p>
               <p>
-                For a more complete C.V., other writing samples, or other
-                inquiries, please
-                <a href="mailto:ian@monochromatic.co">contact me</a>.
+                For a more complete C.V., other writing samples, or other inquiries, please
+                <a href="mailto:ian@monochromatic.co">contact me</a>
+                .
               </p>
             </div>
 
             <aside class="nl" aria-label="Newsletter">
               <p>
-                <a href="https://mnchrm.co/newsletter/">Refrakt</a> — A newsletter about living an examined life.
+                <a href="https://mnchrm.co/newsletter/">Refrakt</a>
+                — A newsletter about living an examined life.
               </p>
               <div class="signup">
-                <script src="https://cdn.jsdelivr.net/ghost/signup-form@~0.4/umd/signup-form.min.js" data-label-1="ianjbattaglia.co" data-button-color="#FF98B6" data-button-text-color="#000000" data-site="https://mnchrm.co/" data-locale="en" async></script>
+                <script
+                  src="https://cdn.jsdelivr.net/ghost/signup-form@~0.4/umd/signup-form.min.js"
+                  data-label-1="ianjbattaglia.co"
+                  data-button-color="#FF98B6"
+                  data-button-text-color="#000000"
+                  data-site="https://mnchrm.co/"
+                  data-locale="en"
+                  async=""
+                ></script>
                 <noscript>
                   <a href="https://mnchrm.co/newsletter/">Subscribe at mnchrm.co</a>
                 </noscript>
@@ -111,7 +132,6 @@
             </aside>
           </div>
         </section>
-
 
         <section class="block" aria-labelledby="essays">
           <h2 id="essays">Essays &amp; Features</h2>
@@ -133,7 +153,10 @@
               </a>
             </li>
             <li>
-              <a class="row" href="https://www.inverse.com/input/features/tatsuo-suzuki-fujifilm-street-photography-controversy">
+              <a
+                class="row"
+                href="https://www.inverse.com/input/features/tatsuo-suzuki-fujifilm-street-photography-controversy"
+              >
                 <span class="year">2020</span>
                 <span class="title">Fujifilm dropped a top street photographer, but did he cross a line?</span>
                 <span class="venue">Input Magazine</span>
@@ -141,7 +164,10 @@
               </a>
             </li>
             <li>
-              <a class="row" href="https://lareviewofbooks.org/article/street-papers-a-story-of-housing-publishing-and-noir/">
+              <a
+                class="row"
+                href="https://lareviewofbooks.org/article/street-papers-a-story-of-housing-publishing-and-noir/"
+              >
                 <span class="year">2020</span>
                 <span class="title">Street Papers: A Story of Housing, Publishing, and Noir</span>
                 <span class="venue">The LA Review of Books</span>
@@ -155,10 +181,18 @@
           <h2 id="reviews">Reviews</h2>
           <ol class="index">
             <li>
-              <a class="row" href="https://chireviewofbooks.com/2023/09/13/the-lingering-pain-of-grief-in-yiyun-lis-wednesdays-child/">
+              <a
+                class="row"
+                href="https://chireviewofbooks.com/2023/09/13/the-lingering-pain-of-grief-in-yiyun-lis-wednesdays-child/"
+              >
                 <span class="year">2023</span>
-                <span class="title">The Lingering Pain of Grief in Yiyun Li’s “Wednesday’s Child”
-                  <span class="sub">Yiyun Li, <em>Wednesday’s Child</em></span></span>
+                <span class="title">
+                  The Lingering Pain of Grief in Yiyun Li’s “Wednesday’s Child”
+                  <span class="sub">
+                    Yiyun Li,
+                    <em>Wednesday’s Child</em>
+                  </span>
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
@@ -166,8 +200,14 @@
             <li>
               <a class="row" href="https://chireviewofbooks.com/2021/12/09/where-you-come-from/">
                 <span class="year">2021</span>
-                <span class="title">Choose Your Own Myth in “Where You Come From”
-                  <span class="sub">Saša Stanišić, <em>Where You Come From</em>, tr. Damion Searls</span></span>
+                <span class="title">
+                  Choose Your Own Myth in “Where You Come From”
+                  <span class="sub">
+                    Saša Stanišić,
+                    <em>Where You Come From</em>
+                    , tr. Damion Searls
+                  </span>
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
@@ -175,8 +215,14 @@
             <li>
               <a class="row" href="https://chireviewofbooks.com/2021/10/27/lives-after-murder-in-lemon/">
                 <span class="year">2021</span>
-                <span class="title">Lives After Murder in “Lemon”
-                  <span class="sub">Kwon Yeo-sun, <em>Lemon</em>, tr. Janet Hong</span></span>
+                <span class="title">
+                  Lives After Murder in “Lemon”
+                  <span class="sub">
+                    Kwon Yeo-sun,
+                    <em>Lemon</em>
+                    , tr. Janet Hong
+                  </span>
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
@@ -184,8 +230,14 @@
             <li>
               <a class="row" href="https://chireviewofbooks.com/2021/08/25/after-the-sun/">
                 <span class="year">2021</span>
-                <span class="title">The Weight and Tenderness of the Present in “After the Sun”
-                  <span class="sub">Jonas Eika, <em>After the Sun</em>, tr. Sherilyn Nicolette Helberg</span></span>
+                <span class="title">
+                  The Weight and Tenderness of the Present in “After the Sun”
+                  <span class="sub">
+                    Jonas Eika,
+                    <em>After the Sun</em>
+                    , tr. Sherilyn Nicolette Helberg
+                  </span>
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
@@ -193,8 +245,14 @@
             <li>
               <a class="row" href="https://chireviewofbooks.com/2020/06/25/tokyo-ueno-station/">
                 <span class="year">2020</span>
-                <span class="title">The Resonance of Memory in “Tokyo Ueno Station”
-                  <span class="sub">Miri Yu, <em>Tokyo Ueno Station</em>, tr. Morgan Giles</span></span>
+                <span class="title">
+                  The Resonance of Memory in “Tokyo Ueno Station”
+                  <span class="sub">
+                    Miri Yu,
+                    <em>Tokyo Ueno Station</em>
+                    , tr. Morgan Giles
+                  </span>
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
@@ -202,8 +260,13 @@
             <li>
               <a class="row" href="https://chireviewofbooks.com/2020/01/06/garth-greenwell-cleanness/">
                 <span class="year">2020</span>
-                <span class="title">The Intimacy of a Moment
-                  <span class="sub">Garth Greenwell, <em>Cleanness</em></span></span>
+                <span class="title">
+                  The Intimacy of a Moment
+                  <span class="sub">
+                    Garth Greenwell,
+                    <em>Cleanness</em>
+                  </span>
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
@@ -215,23 +278,36 @@
           <h2 id="interviews">Interviews</h2>
           <ol class="index">
             <li>
-              <a class="row" href="https://chireviewofbooks.com/2023/08/15/the-translators-voice-morgan-giles-on-translating-yu-miris-the-end-of-august/">
+              <a
+                class="row"
+                href="https://chireviewofbooks.com/2023/08/15/the-translators-voice-morgan-giles-on-translating-yu-miris-the-end-of-august/"
+              >
                 <span class="year">2023</span>
-                <span class="title">The Translator’s Voice — Morgan Giles on Translating Yu Miri’s “The End of August”</span>
+                <span class="title">
+                  The Translator’s Voice — Morgan Giles on Translating Yu Miri’s “The End of August”
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
-              <a class="row" href="https://chireviewofbooks.com/2023/08/08/the-translators-voice-frances-riddle-on-translating-claudia-pineiros-a-little-luck/">
+              <a
+                class="row"
+                href="https://chireviewofbooks.com/2023/08/08/the-translators-voice-frances-riddle-on-translating-claudia-pineiros-a-little-luck/"
+              >
                 <span class="year">2023</span>
-                <span class="title">The Translator’s Voice — Frances Riddle on Translating Claudia Piñeiro’s “A Little Luck”</span>
+                <span class="title">
+                  The Translator’s Voice — Frances Riddle on Translating Claudia Piñeiro’s “A Little Luck”
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
-              <a class="row" href="https://www.full-stop.net/2021/06/02/interviews/ian-battaglia/sam-bett-and-david-boyd/">
+              <a
+                class="row"
+                href="https://www.full-stop.net/2021/06/02/interviews/ian-battaglia/sam-bett-and-david-boyd/"
+              >
                 <span class="year">2021</span>
                 <span class="title">Sam Bett and David Boyd on Translating Kawakami Mieko’s Heaven</span>
                 <span class="venue">Full Stop</span>
@@ -239,18 +315,47 @@
               </a>
             </li>
             <li>
-              <a class="row" href="https://chireviewofbooks.com/2021/05/25/an-interview-with-keiler-roberts-about-the-evolution-of-comic-autobiography-in-my-begging-chart/">
+              <a
+                class="row"
+                href="https://chireviewofbooks.com/2021/05/25/an-interview-with-keiler-roberts-about-the-evolution-of-comic-autobiography-in-my-begging-chart/"
+              >
                 <span class="year">2021</span>
-                <span class="title">An Interview with Keiler Roberts About The Evolution of Comic Autobiography in “My Begging Chart”</span>
+                <span class="title">
+                  An Interview with Keiler Roberts About The Evolution of Comic Autobiography in “My Begging Chart”
+                </span>
                 <span class="venue">The Chicago Review of Books</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
-              <a class="row" href="https://chireviewofbooks.com/2021/01/25/duality-complexity-and-the-architecture-of-a-story-in-consent/">
+              <a
+                class="row"
+                href="https://chireviewofbooks.com/2021/01/25/duality-complexity-and-the-architecture-of-a-story-in-consent/"
+              >
                 <span class="year">2021</span>
                 <span class="title">Duality, Complexity, and the Architecture of a Story in “Consent”</span>
                 <span class="venue">The Chicago Review of Books</span>
+                <span class="go" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ol>
+        </section>
+
+        <section class="block" aria-labelledby="screenplays">
+          <h2 id="screenplays">Screenplays</h2>
+          <ol class="index">
+            <li>
+              <!-- CONFIRM YEAR: 2022 is inferred from the festival page's ID and listing; the page itself states no year. -->
+              <a
+                class="row"
+                href="https://watch.nashfilm.org/nashfilmfest/play/6334fc82aa23fe003060c76f/62f525de2f3d2b0045cc6f6f"
+              >
+                <span class="year">2022</span>
+                <span class="title">
+                  “Hermie”
+                  <span class="sub">Selected to write the official adaptation of Nathaniel Rich’s short story</span>
+                </span>
+                <span class="venue">Screenplay</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
             </li>
@@ -277,9 +382,14 @@
               </a>
             </li>
             <li>
-              <a class="row" href="https://soundcloud.com/tofugu/things-i-wish-i-knew-when-i-was-a-beginner-japanese-learner-feat-ian-battaglia">
+              <a
+                class="row"
+                href="https://soundcloud.com/tofugu/things-i-wish-i-knew-when-i-was-a-beginner-japanese-learner-feat-ian-battaglia"
+              >
                 <span class="year">2022</span>
-                <span class="title">Things I Wish I Knew When I Was A Beginner Japanese Learner, Feat. Ian Battaglia</span>
+                <span class="title">
+                  Things I Wish I Knew When I Was A Beginner Japanese Learner, Feat. Ian Battaglia
+                </span>
                 <span class="venue">Tofugu</span>
                 <span class="go" aria-hidden="true">↗</span>
               </a>
@@ -294,34 +404,27 @@
             </li>
           </ol>
         </section>
-
         <section class="block" aria-labelledby="honors">
           <h2 id="honors">Honors</h2>
           <ol class="index">
             <li>
               <div class="row">
                 <span class="year">2024</span>
-                <span class="title">StoryStudio StoryBoard
-                  <span class="sub">Member of the fiction cohort</span></span>
+                <span class="title">
+                  StoryStudio StoryBoard
+                  <span class="sub">Member of the fiction cohort</span>
+                </span>
                 <span class="venue">Fiction</span>
                 <span class="go" aria-hidden="true"></span>
               </div>
             </li>
             <li>
-              <!-- CONFIRM YEAR: 2022 is inferred from the festival page's ID and listing; the page itself states no year. -->
-              <a class="row" href="https://watch.nashfilm.org/nashfilmfest/play/6334fc82aa23fe003060c76f/62f525de2f3d2b0045cc6f6f">
-                <span class="year">2022</span>
-                <span class="title">“Hermie”
-                  <span class="sub">Selected to write the official adaptation of Nathaniel Rich’s short story</span></span>
-                <span class="venue">Screenplay</span>
-                <span class="go" aria-hidden="true">↗</span>
-              </a>
-            </li>
-            <li>
               <div class="row">
                 <span class="year">2020</span>
-                <span class="title">Gradient Retreat
-                  <span class="sub">Galiano Island</span></span>
+                <span class="title">
+                  Gradient Retreat
+                  <span class="sub">Galiano Island</span>
+                </span>
                 <span class="venue">Accepted</span>
                 <span class="go" aria-hidden="true"></span>
               </div>
@@ -330,8 +433,10 @@
               <!-- CONFIRM YEAR: 2017 per Ian ("I believe"). -->
               <div class="row">
                 <span class="year">2017</span>
-                <span class="title">Residencia Corazón
-                  <span class="sub">La Plata, Buenos Aires</span></span>
+                <span class="title">
+                  Residencia Corazón
+                  <span class="sub">La Plata, Buenos Aires</span>
+                </span>
                 <span class="venue">Accepted</span>
                 <span class="go" aria-hidden="true"></span>
               </div>
@@ -342,9 +447,15 @@
 
       <footer class="foot">
         <div class="foot-row">
-          <p>&copy; 2026 Ian J. Battaglia <span class="dot" aria-hidden="true">·</span> <a href="mailto:ian@monochromatic.co">ian@monochromatic.co</a></p>
+          <p>
+            © 2026 Ian J. Battaglia
+            <span class="dot" aria-hidden="true">·</span>
+            <a href="mailto:ian@monochromatic.co">ian@monochromatic.co</a>
+          </p>
           <p class="theme" role="group" aria-label="Color theme">
-            <button type="button" data-theme-set="light" aria-pressed="false">Light</button><span class="sep" aria-hidden="true">/</span><button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
+            <button type="button" data-theme-set="light" aria-pressed="false">Light</button>
+            <span class="sep" aria-hidden="true">/</span>
+            <button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
           </p>
         </div>
         <div class="emblem" aria-hidden="true"></div>
@@ -354,36 +465,48 @@
     <script>
       (function () {
         var root = document.documentElement;
-        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        var $ = function (id) { return document.getElementById(id); };
-        var clamp = function (v, lo, hi) { return Math.max(lo, Math.min(hi, v)); };
+        var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var $ = function (id) {
+          return document.getElementById(id);
+        };
+        var clamp = function (v, lo, hi) {
+          return Math.max(lo, Math.min(hi, v));
+        };
 
         /* Theme: Light / Dark. Auto follows the device; picking the option
            that matches the device returns to auto. */
-        var dark = window.matchMedia('(prefers-color-scheme: dark)');
-        var buttons = document.querySelectorAll('[data-theme-set]');
-        function device() { return dark.matches ? 'dark' : 'light'; }
-        function active() { return root.getAttribute('data-theme') || device(); }
+        var dark = window.matchMedia("(prefers-color-scheme: dark)");
+        var buttons = document.querySelectorAll("[data-theme-set]");
+        function device() {
+          return dark.matches ? "dark" : "light";
+        }
+        function active() {
+          return root.getAttribute("data-theme") || device();
+        }
         function paint() {
           var a = active();
           buttons.forEach(function (b) {
-            b.setAttribute('aria-pressed', String(b.getAttribute('data-theme-set') === a));
+            b.setAttribute("aria-pressed", String(b.getAttribute("data-theme-set") === a));
           });
         }
         buttons.forEach(function (b) {
-          b.addEventListener('click', function () {
-            var v = b.getAttribute('data-theme-set');
+          b.addEventListener("click", function () {
+            var v = b.getAttribute("data-theme-set");
             if (v === device()) {
-              root.removeAttribute('data-theme');
-              try { localStorage.removeItem('theme'); } catch (e) {}
+              root.removeAttribute("data-theme");
+              try {
+                localStorage.removeItem("theme");
+              } catch (e) {}
             } else {
-              root.setAttribute('data-theme', v);
-              try { localStorage.setItem('theme', v); } catch (e) {}
+              root.setAttribute("data-theme", v);
+              try {
+                localStorage.setItem("theme", v);
+              } catch (e) {}
             }
             paint();
           });
         });
-        if (dark.addEventListener) dark.addEventListener('change', paint);
+        if (dark.addEventListener) dark.addEventListener("change", paint);
         else if (dark.addListener) dark.addListener(paint);
         paint();
 
@@ -391,42 +514,108 @@
         function moon(d) {
           var SYN = 29.530588853;
           var days = (d.getTime() - Date.UTC(2000, 0, 6, 18, 14)) / 86400000;
-          var p = ((days / SYN) % 1 + 1) % 1;
-          var names = ['New moon', 'Waxing crescent', 'First quarter', 'Waxing gibbous',
-            'Full moon', 'Waning gibbous', 'Last quarter', 'Waning crescent'];
+          var p = (((days / SYN) % 1) + 1) % 1;
+          var names = [
+            "New moon",
+            "Waxing crescent",
+            "First quarter",
+            "Waxing gibbous",
+            "Full moon",
+            "Waning gibbous",
+            "Last quarter",
+            "Waning crescent",
+          ];
           var lit = (1 - Math.cos(2 * Math.PI * p)) / 2;
-          var r = 5.25, c = 6, k = Math.abs(Math.cos(2 * Math.PI * p)) * r;
-          var waxing = p < 0.5, gibbous = lit > 0.5;
+          var r = 5.25,
+            c = 6,
+            k = Math.abs(Math.cos(2 * Math.PI * p)) * r;
+          var waxing = p < 0.5,
+            gibbous = lit > 0.5;
           // Lit side is the right half when waxing, the left when waning
           var outer = waxing ? 1 : 0;
-          var disc = 'M' + (c - r) + ' ' + c + 'A' + r + ' ' + r + ' 0 1 0 ' + (c + r) + ' ' + c + 'A' + r + ' ' + r + ' 0 1 0 ' + (c - r) + ' ' + c + 'Z';
-          var path = disc + 'M' + c + ' ' + (c - r) + 'A' + r + ' ' + r + ' 0 0 ' + outer + ' ' + c + ' ' + (c + r) +
-            'A' + k.toFixed(2) + ' ' + r + ' 0 0 ' + (gibbous ? (waxing ? 1 : 0) : (waxing ? 0 : 1)) + ' ' + c + ' ' + (c - r) + 'Z';
+          var disc =
+            "M" +
+            (c - r) +
+            " " +
+            c +
+            "A" +
+            r +
+            " " +
+            r +
+            " 0 1 0 " +
+            (c + r) +
+            " " +
+            c +
+            "A" +
+            r +
+            " " +
+            r +
+            " 0 1 0 " +
+            (c - r) +
+            " " +
+            c +
+            "Z";
+          var path =
+            disc +
+            "M" +
+            c +
+            " " +
+            (c - r) +
+            "A" +
+            r +
+            " " +
+            r +
+            " 0 0 " +
+            outer +
+            " " +
+            c +
+            " " +
+            (c + r) +
+            "A" +
+            k.toFixed(2) +
+            " " +
+            r +
+            " 0 0 " +
+            (gibbous ? (waxing ? 1 : 0) : waxing ? 0 : 1) +
+            " " +
+            c +
+            " " +
+            (c - r) +
+            "Z";
           return { name: names[Math.floor(p * 8 + 0.5) % 8], lit: Math.round(lit * 100), path: path };
         }
 
         /* Clocks: Tokyo, plus the viewer's time zone city. The city comes from
            the browser's time zone, so nothing is requested or stored. */
         try {
-          var HOME = 'Asia/Tokyo';
-          var me = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+          var HOME = "Asia/Tokyo";
+          var me = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
           var FIX = {
-            Calcutta: 'Kolkata', Saigon: 'Ho Chi Minh City', Kiev: 'Kyiv',
-            Rangoon: 'Yangon', Katmandu: 'Kathmandu', Sao_Paulo: 'São Paulo'
+            Calcutta: "Kolkata",
+            Saigon: "Ho Chi Minh City",
+            Kiev: "Kyiv",
+            Rangoon: "Yangon",
+            Katmandu: "Kathmandu",
+            Sao_Paulo: "São Paulo",
           };
-          var showMe = me.indexOf('/') > 0 && me !== HOME && !/^Etc\//.test(me);
-          var jpT = $('t-jp'), meT = $('t-me'), timer;
+          var showMe = me.indexOf("/") > 0 && me !== HOME && !/^Etc\//.test(me);
+          var jpT = $("t-jp"),
+            meT = $("t-me"),
+            timer;
 
           if (showMe) {
-            var key = me.split('/').pop();
-            $('me-city').textContent = (FIX[key] || key).replace(/_/g, ' ');
-            $('clock-me').hidden = false;
+            var key = me.split("/").pop();
+            $("me-city").textContent = (FIX[key] || key).replace(/_/g, " ");
+            $("clock-me").hidden = false;
           }
 
           var hm = function (tz, d) {
             var o = {};
-            new Intl.DateTimeFormat('en-GB', { timeZone: tz, hourCycle: 'h23', hour: '2-digit', minute: '2-digit' })
-              .formatToParts(d).forEach(function (p) { o[p.type] = p.value; });
+            new Intl.DateTimeFormat("en-GB", { timeZone: tz, hourCycle: "h23", hour: "2-digit", minute: "2-digit" })
+              .formatToParts(d)
+              .forEach(function (p) {
+                o[p.type] = p.value;
+              });
             return o;
           };
           var put = function (el, o) {
@@ -439,42 +628,60 @@
             put(jpT, hm(HOME, d));
             if (showMe) put(meT, hm(me, d));
             var m = moon(d);
-            $('moon-path').setAttribute('d', m.path);
-            $('moon').setAttribute('data-tip', m.name + ' · ' + m.lit + '% lit');
-            $('moon').setAttribute('aria-label', m.name);
+            $("moon-path").setAttribute("d", m.path);
+            $("moon").setAttribute("data-tip", m.name + " · " + m.lit + "% lit");
+            $("moon").setAttribute("aria-label", m.name);
             clearTimeout(timer);
             timer = setTimeout(tick, 60000 - (d.getSeconds() * 1000 + d.getMilliseconds()) + 50);
           };
           tick();
-          document.addEventListener('visibilitychange', function () { if (!document.hidden) tick(); });
+          document.addEventListener("visibilitychange", function () {
+            if (!document.hidden) tick();
+          });
         } catch (e) {}
 
         /* Portrait on the name: follows the cursor on desktop, tap to toggle on touch.
            Photos load one at a time, as needed, never all at once. */
-        var nameEl = $('name');
+        var nameEl = $("name");
         var SHOTS = [
-          ['portrait-camera', 'Ian raising a camera to his eye on a sunlit street'],
-          ['portrait-night', 'Ian standing in a crowd on a night street'],
-          ['portrait-gallery', 'Ian taking a photo with a rangefinder in a gallery, in black and white'],
-          ['portrait-pagoda', 'Ian with two film cameras in front of a red pagoda'],
-          ['portrait-run', 'Ian making a peace sign in the rain in front of a giant red RUN banner'],
-          ['portrait-snow', 'Ian photographing in the snow, in black and white'],
-          ['portrait-moon', 'Ian at night in front of a giant glowing moon'],
-          ['portrait-jacket', 'Ian standing on an elevated road with office towers behind']
+          ["portrait-camera", "Ian raising a camera to his eye on a sunlit street"],
+          ["portrait-night", "Ian standing in a crowd on a night street"],
+          ["portrait-gallery", "Ian taking a photo with a rangefinder in a gallery, in black and white"],
+          ["portrait-pagoda", "Ian with two film cameras in front of a red pagoda"],
+          ["portrait-run", "Ian making a peace sign in the rain in front of a giant red RUN banner"],
+          ["portrait-snow", "Ian photographing in the snow, in black and white"],
+          ["portrait-moon", "Ian at night in front of a giant glowing moon"],
+          ["portrait-jacket", "Ian standing on an elevated road with office towers behind"],
         ];
-        var order = SHOTS.map(function (_, i) { return i; }).sort(function () { return Math.random() - 0.5; });
-        var pos = -1, pr, imgs = [], cur = -1;
-        var shown = false, touch = false, raf = 0, cx = 0, cy = 0, tx = 0, ty = 0;
+        var order = SHOTS.map(function (_, i) {
+          return i;
+        }).sort(function () {
+          return Math.random() - 0.5;
+        });
+        var pos = -1,
+          pr,
+          imgs = [],
+          cur = -1;
+        var shown = false,
+          touch = false,
+          raf = 0,
+          cx = 0,
+          cy = 0,
+          tx = 0,
+          ty = 0;
         var saveData = navigator.connection && navigator.connection.saveData;
 
         function build() {
           if (pr) return;
-          pr = document.createElement('div');
-          pr.className = 'portrait';
-          pr.setAttribute('aria-hidden', 'true');
+          pr = document.createElement("div");
+          pr.className = "portrait";
+          pr.setAttribute("aria-hidden", "true");
           SHOTS.forEach(function (s) {
             var im = new Image();
-            im.alt = s[1]; im.width = 560; im.height = 560; im.decoding = 'async';
+            im.alt = s[1];
+            im.width = 560;
+            im.height = 560;
+            im.decoding = "async";
             pr.appendChild(im);
             imgs.push(im);
           });
@@ -482,16 +689,19 @@
         }
         function load(i) {
           var im = imgs[i];
-          if (!im.getAttribute('src')) im.src = 'assets/images/' + SHOTS[i][0] + '.webp';
+          if (!im.getAttribute("src")) im.src = "assets/images/" + SHOTS[i][0] + ".webp";
           return im;
         }
-        function warm() { // fetch the first one and the one after, when idle
+        function warm() {
+          // fetch the first one and the one after, when idle
           build();
           load(order[0]);
           load(order[1]);
         }
         if (!saveData) {
-          window.addEventListener('load', function () { (window.requestIdleCallback || setTimeout)(warm); });
+          window.addEventListener("load", function () {
+            (window.requestIdleCallback || setTimeout)(warm);
+          });
         }
 
         function aim(x, y) {
@@ -502,7 +712,7 @@
         function frame() {
           cx += (tx - cx) * (reduce ? 1 : 0.18);
           cy += (ty - cy) * (reduce ? 1 : 0.18);
-          pr.style.transform = 'translate3d(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px,0)';
+          pr.style.transform = "translate3d(" + cx.toFixed(1) + "px," + cy.toFixed(1) + "px,0)";
           if (shown) raf = requestAnimationFrame(frame);
         }
         function show() {
@@ -511,38 +721,46 @@
           cur = order[pos];
           var im = load(cur);
           load(order[(pos + 1) % order.length]); // warm the next one
-          imgs.forEach(function (x) { x.classList.remove('on'); });
-          var on = function () { if (shown && cur === imgs.indexOf(im)) im.classList.add('on'); };
+          imgs.forEach(function (x) {
+            x.classList.remove("on");
+          });
+          var on = function () {
+            if (shown && cur === imgs.indexOf(im)) im.classList.add("on");
+          };
           shown = true;
-          if (im.complete && im.naturalWidth) on(); else im.addEventListener('load', on, { once: true });
-          pr.setAttribute('aria-hidden', 'false');
-          cx = tx; cy = ty;
-          pr.classList.add('on');
+          if (im.complete && im.naturalWidth) on();
+          else im.addEventListener("load", on, { once: true });
+          pr.setAttribute("aria-hidden", "false");
+          cx = tx;
+          cy = ty;
+          pr.classList.add("on");
           cancelAnimationFrame(raf);
           frame();
         }
         function hide() {
           if (!pr) return;
           shown = false;
-          pr.classList.remove('on');
-          pr.setAttribute('aria-hidden', 'true');
+          pr.classList.remove("on");
+          pr.setAttribute("aria-hidden", "true");
           cancelAnimationFrame(raf);
         }
 
-        nameEl.addEventListener('pointerdown', function (e) { touch = e.pointerType === 'touch'; });
-        nameEl.addEventListener('pointerenter', function (e) {
-          if (e.pointerType === 'touch') return;
+        nameEl.addEventListener("pointerdown", function (e) {
+          touch = e.pointerType === "touch";
+        });
+        nameEl.addEventListener("pointerenter", function (e) {
+          if (e.pointerType === "touch") return;
           build();
           aim(e.clientX + 28, e.clientY - pr.offsetWidth / 2);
           show();
         });
-        nameEl.addEventListener('pointermove', function (e) {
-          if (shown && e.pointerType !== 'touch') aim(e.clientX + 28, e.clientY - pr.offsetWidth / 2);
+        nameEl.addEventListener("pointermove", function (e) {
+          if (shown && e.pointerType !== "touch") aim(e.clientX + 28, e.clientY - pr.offsetWidth / 2);
         });
-        nameEl.addEventListener('pointerleave', function (e) {
-          if (e.pointerType !== 'touch') hide();
+        nameEl.addEventListener("pointerleave", function (e) {
+          if (e.pointerType !== "touch") hide();
         });
-        nameEl.addEventListener('click', function () {
+        nameEl.addEventListener("click", function () {
           if (!touch) return;
           if (shown) return hide();
           build();
@@ -550,34 +768,47 @@
           aim(r.right - pr.offsetWidth, r.bottom + 10);
           show();
         });
-        document.addEventListener('click', function (e) { if (shown && touch && e.target !== nameEl) hide(); });
-        window.addEventListener('scroll', function () { if (shown && touch) hide(); }, { passive: true });
+        document.addEventListener("click", function (e) {
+          if (shown && touch && e.target !== nameEl) hide();
+        });
+        window.addEventListener(
+          "scroll",
+          function () {
+            if (shown && touch) hide();
+          },
+          { passive: true },
+        );
 
         if (!reduce) {
           /* A shooting star, so faint you wonder if you saw it. Now and then,
              sometimes two or three in quick succession. */
-          var sky = document.createElement('div');
-          sky.className = 'sky';
-          sky.setAttribute('aria-hidden', 'true');
+          var sky = document.createElement("div");
+          sky.className = "sky";
+          sky.setAttribute("aria-hidden", "true");
           document.body.appendChild(sky);
 
           var shoot = function () {
             if (document.hidden) return;
-            var s = document.createElement('span');
-            var vw = window.innerWidth, vh = window.innerHeight;
+            var s = document.createElement("span");
+            var vw = window.innerWidth,
+              vh = window.innerHeight;
             var dist = Math.min(vw * 0.45, 520);
-            s.className = 'star';
-            s.textContent = '.    .   -   --   ---  ----*';
-            s.style.left = vw * (0.05 + Math.random() * 0.6) + 'px';
-            s.style.top = vh * (0.05 + Math.random() * 0.4) + 'px';
+            s.className = "star";
+            s.textContent = ".    .   -   --   ---  ----*";
+            s.style.left = vw * (0.05 + Math.random() * 0.6) + "px";
+            s.style.top = vh * (0.05 + Math.random() * 0.4) + "px";
             sky.appendChild(s);
-            s.animate([
-              { transform: 'rotate(24deg) translateX(0)', opacity: 0 },
-              { opacity: 0.45, offset: 0.15 },
-              { opacity: 0.45, offset: 0.65 },
-              { transform: 'rotate(24deg) translateX(' + dist + 'px)', opacity: 0 }
-            ], { duration: 1400 + Math.random() * 800, easing: 'cubic-bezier(.35,0,.65,1)' })
-              .onfinish = function () { s.remove(); };
+            s.animate(
+              [
+                { transform: "rotate(24deg) translateX(0)", opacity: 0 },
+                { opacity: 0.45, offset: 0.15 },
+                { opacity: 0.45, offset: 0.65 },
+                { transform: "rotate(24deg) translateX(" + dist + "px)", opacity: 0 },
+              ],
+              { duration: 1400 + Math.random() * 800, easing: "cubic-bezier(.35,0,.65,1)" },
+            ).onfinish = function () {
+              s.remove();
+            };
           };
           var skyLoop = function () {
             shoot();
@@ -588,43 +819,53 @@
           setTimeout(skyLoop, 20000 + Math.random() * 25000);
         }
 
-          /* Easter egg: type "hadouken", or press down, right, P */
-          var buf = [];
-          document.addEventListener('keydown', function (e) {
-            if (e.metaKey || e.ctrlKey || e.altKey) return;
-            buf.push(e.key.length === 1 ? e.key.toLowerCase() : e.key);
-            buf = buf.slice(-8);
-            var s = buf.join(' ');
-            if (/ArrowDown ArrowRight p$/.test(s) || /h a d o u k e n$/.test(s)) {
-              buf = [];
-              var f = document.createElement('span');
-              f.className = 'fireball';
-              f.textContent = '~~~(@)';
-              f.setAttribute('aria-hidden', 'true');
-              document.body.appendChild(f);
-              if (reduce) { // no travel: just a brief fade in place
-                f.style.left = '10vw';
-                f.animate([{ opacity: 1 }, { opacity: 1, offset: 0.6 }, { opacity: 0 }], { duration: 900 })
-                  .onfinish = function () { f.remove(); };
-              } else {
-                f.animate([
-                  { transform: 'translateX(-120px)', opacity: 0 },
+        /* Easter egg: type "hadouken", or press down, right, P */
+        var buf = [];
+        document.addEventListener("keydown", function (e) {
+          if (e.metaKey || e.ctrlKey || e.altKey) return;
+          buf.push(e.key.length === 1 ? e.key.toLowerCase() : e.key);
+          buf = buf.slice(-8);
+          var s = buf.join(" ");
+          if (/ArrowDown ArrowRight p$/.test(s) || /h a d o u k e n$/.test(s)) {
+            buf = [];
+            var f = document.createElement("span");
+            f.className = "fireball";
+            f.textContent = "~~~(@)";
+            f.setAttribute("aria-hidden", "true");
+            document.body.appendChild(f);
+            if (reduce) {
+              // no travel: just a brief fade in place
+              f.style.left = "10vw";
+              f.animate([{ opacity: 1 }, { opacity: 1, offset: 0.6 }, { opacity: 0 }], { duration: 900 }).onfinish =
+                function () {
+                  f.remove();
+                };
+            } else {
+              f.animate(
+                [
+                  { transform: "translateX(-120px)", opacity: 0 },
                   { opacity: 1, offset: 0.1 },
-                  { transform: 'translateX(' + (window.innerWidth + 40) + 'px)', opacity: 1 }
-                ], { duration: 900, easing: 'cubic-bezier(.5,0,.9,.6)' })
-                  .onfinish = function () { f.remove(); };
-              }
+                  { transform: "translateX(" + (window.innerWidth + 40) + "px)", opacity: 1 },
+                ],
+                { duration: 900, easing: "cubic-bezier(.5,0,.9,.6)" },
+              ).onfinish = function () {
+                f.remove();
+              };
             }
-          });
+          }
+        });
         /* Tab title while you are away */
         var title = document.title;
-        document.addEventListener('visibilitychange', function () {
-          document.title = document.hidden ? 'また来てね' : title;
+        document.addEventListener("visibilitychange", function () {
+          document.title = document.hidden ? "また来てね" : title;
         });
 
         try {
-          console.log('%cIan J. Battaglia', 'font-weight:600;font-size:14px',
-            '\nHand-written HTML and CSS.\nTry typing: hadouken');
+          console.log(
+            "%cIan J. Battaglia",
+            "font-weight:600;font-size:14px",
+            "\nHand-written HTML and CSS.\nTry typing: hadouken",
+          );
         } catch (e) {}
       })();
     </script>
